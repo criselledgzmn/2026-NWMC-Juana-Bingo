@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GFPS Human Bingo</title>
+</head>
+<body style="background-color: #f7d6ff; text-align: center; font-family: sans-serif; padding: 20px;">
+
+  <h1>GFPS Human Bingo</h1>
+
+  <!-- New Link Section -->
+  <p style="font-size: 1.2rem; font-weight: bold;">
+    Click this link to <a href="" id="download-link" download="bingo-card.png">download the bingo card</a> below
+  </p>
+  
+  <div style="margin: 20px auto; max-width: 600px; background: rgba(255,255,255,0.5); padding: 15px; border-radius: 10px;">
+    <h3>How to Print?</h3>
+    <ol style="display: inline-block; text-align: left;">
+      <li>Right click the card and "Save image as."</li>
+      <li>Save the image to your computer.</li>
+      <li>Open the saved file.</li>
+      <li>Right click the file and press "Print."</li>
+    </ol>
+  </div>
+
+  <!-- The Bingo Card Image -->
+  <img id="random-image" src="" alt="GFPS Human Bingo" style="max-width: 100%; height: auto; border: 2px solid #333; border-radius: 8px;">
+
+  <script>
+    // Logic to set the image source and the download link
+    const images = ["bingo1.png", "bingo2.png", "bingo3.png"]; // Add your image filenames here
+    const randomImage = images[Math.floor(Math.random() * images.length)];
+    
+    const imgElement = document.getElementById('random-image');
+    const linkElement = document.getElementById('download-link');
+
+    // Update both the image display and the download link destination
+    imgElement.src = randomImage;
+    linkElement.href = randomImage;
+  </script>
+
+</body>
+</html>
